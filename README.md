@@ -15,15 +15,15 @@ server.address=10.255.255.1
 
 |  |  |  
 |--|--|  
-| [landingpage.jar](http://demogitjava.ddns.net:8000/landingpage-0.0.1-SNAPSHOT.jar) |  2023 08 24|  
- [war - landingpage.war](http://demogitjava.ddns.net:8000/landingpage-0.0.1-SNAPSHOT.war) |  2023 10 28|  
+| [landingpage.jar](http://217.160.255.254:8000/landingpage-0.0.1-SNAPSHOT.jar) |  2023 08 24|  
+ [war - landingpage.war](http://217.160.255.254:8000/landingpage-0.0.1-SNAPSHOT.war) |  2023 10 28|  
 
 
 
 |  |  |  
 |--|--|  
-| [maven 3.9.15](http://demogitjava.ddns.net:8000/java-ide/apache-maven-3.9.15-bin.tar.gz) |  2026 05|  
- [openjdk25](http://demogitjava.ddns.net:8000/java-ide/openjdk-25.0.2_linux-x64_bin.tar.gz) |  2026 05|  
+| [maven 3.9.15](http://217.160.255.254:8000/java-ide/apache-maven-3.9.15-bin.tar.gz) |  2026 05|  
+ [openjdk25](http://217.160.255.254:8000/java-ide/openjdk-25.0.2_linux-x64_bin.tar.gz) |  2026 05|  
 
 
 change runtime with
@@ -56,6 +56,14 @@ The login for the database over jdbc is
 
 > 'root' 'jj78mvpr52k1'
 >
+default
+or ipfire dmz
+> jdbc:derby://10.255.255.1:1527//root/derbydemodb 
+> 'jdbc:derby://10.255.255.1:1527//root/derbyshopdb'
+> 'jdbc:derby://10.255.255.1:1527//root/derbymawi'
+
+wan 
+
 > jdbc:derby://217.160.255.254:1527//root/derbydemodb 
 > 'jdbc:derby://217.160.255.254:1527//root/derbyshopdb'
 > 'jdbc:derby://217.160.255.254:1527//root/derbymawi'
@@ -65,6 +73,9 @@ or over vpn
 > jdbc:derby://192.168.10.56:1527//root/derbydemodb 
 > 'jdbc:derby://192.168.10.56:1527//root/derbyshopdb'
 > 'jdbc:derby://192.168.10.56:1527//root/derbymawi'
+
+
+
 
 to edit the port of the tomcat server  
 look at the application.properties  
